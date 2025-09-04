@@ -1,12 +1,40 @@
-# React + Vite
+#Quiz App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple Quiz Application built as part of an assignment.  
+This app allows users to answer multiple-choice questions and view their results at the end of the quiz.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 How to Run This Project
 
-## Expanding the ESLint configuration
+### 1. Clone the Repository
+Open your terminal and run:
+```bash
+git clone https://github.com/Anshikakhr/Quiz-App.git
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 2. Navigate to the Project Folder
+```bash
+cd Quiz-App
+```
+
+### 3. Install Dependencies
+Make sure you have **Node.js** and **npm** installed.  
+Then run:
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+```bash
+npm start
+```
+
+### 5. Open in Browser
+Once the server starts, open the link in your browser to view the app.
+
+---
+
+## 🛠 Requirements
+- Node.js (v14 or above recommended)  
+- npm (comes with Node.js)  
