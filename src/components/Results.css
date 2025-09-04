@@ -1,0 +1,97 @@
+/* Solid page background everywhere (no gradient) */
+html, body, #root {
+  height: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #2a5298; /* <-- pick your single blue here */
+  font-family: Arial, sans-serif;
+}
+
+/* Results layout */
+.results-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  background: transparent; /* ensure the page color shows through */
+}
+
+/* Results card */
+.results-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 16px;
+  width: 800px;
+  max-width: 95%;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Header */
+.results-header {
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+/* Summary */
+.results-summary {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 2rem;
+  color: #555;
+}
+
+/* Each result item */
+.result-item {
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 1rem;
+  border-left: 6px solid #3498db;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.result-question {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.result-answer {
+  font-size: 15px;
+  margin: 4px 0;
+}
+
+.correct { color: #2ecc71; font-weight: bold; }
+.wrong   { color: #e74c3c; font-weight: bold; }
+.skipped { color: #f39c12; font-weight: bold; }
+
+/* Restart button */
+.restart-btn {
+  display: block;
+  margin: 2rem auto 0;
+  padding: 12px 20px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.restart-btn:hover { background: #388e3c; }
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

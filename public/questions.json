@@ -1,0 +1,115 @@
+{
+  "easy": [
+    {
+      "question": "Which programming language is primarily used for Android app development?",
+      "options": ["Java", "Python", "C#", "Ruby"],
+      "answer": "Java"
+    },
+    {
+      "question": "Which database is known as a NoSQL database?",
+      "options": ["MySQL", "MongoDB", "PostgreSQL", "Oracle"],
+      "answer": "MongoDB"
+    },
+    {
+      "question": "Which symbol is used for single-line comments in Java?",
+      "options": ["//", "#", "/* */", "<!-- -->"],
+      "answer": "//"
+    },
+    {
+      "question": "Which of these is a version control system?",
+      "options": ["Git", "NPM", "Docker", "Jenkins"],
+      "answer": "Git"
+    },
+    {
+      "question": "Which SQL command is used to retrieve data?",
+      "options": ["INSERT", "SELECT", "UPDATE", "DELETE"],
+      "answer": "SELECT"
+    },
+    {
+      "question": "What does HTML stand for?",
+      "options": ["Hyper Transfer Markup Language", "HyperText Markup Language", "Hyperlink Markup Language", "HighText Markup Language"],
+      "answer": "HyperText Markup Language"
+    },
+    {
+      "question": "In OOP, which concept is represented by 'is-a' relationship?",
+      "options": ["Encapsulation", "Inheritance", "Polymorphism", "Abstraction"],
+      "answer": "Inheritance"
+    }
+  ],
+  "medium": [
+    {
+      "question": "In SQL, which clause is used to filter rows?",
+      "options": ["WHERE", "HAVING", "GROUP BY", "ORDER BY"],
+      "answer": "WHERE"
+    },
+    {
+      "question": "Which HTTP status code represents 'Not Found'?",
+      "options": ["200", "301", "404", "500"],
+      "answer": "404"
+    },
+    {
+      "question": "Which data structure works on FIFO principle?",
+      "options": ["Stack", "Queue", "Linked List", "Tree"],
+      "answer": "Queue"
+    },
+    {
+      "question": "What is the time complexity of binary search in a sorted array?",
+      "options": ["O(n)", "O(log n)", "O(n^2)", "O(1)"],
+      "answer": "O(log n)"
+    },
+    {
+      "question": "Which design pattern ensures only one instance of a class is created?",
+      "options": ["Factory", "Observer", "Singleton", "Builder"],
+      "answer": "Singleton"
+    },
+    {
+      "question": "Which HTTP method is idempotent and used to update resources?",
+      "options": ["GET", "POST", "PUT", "PATCH"],
+      "answer": "PUT"
+    },
+    {
+      "question": "Which principle in OOP says 'classes should have only one reason to change'?",
+      "options": ["Open-Closed Principle", "Single Responsibility Principle", "Liskov Substitution Principle", "Dependency Inversion Principle"],
+      "answer": "Single Responsibility Principle"
+    }
+   
+  ],
+  "hard": [
+    {
+      "question": "What is the output of: console.log([] == []);",
+      "options": ["true", "false", "undefined", "error"],
+      "answer": "false"
+    },
+    {
+      "question": "Which database isolation level prevents dirty reads?",
+      "options": ["Read Uncommitted", "Read Committed", "Repeatable Read", "Serializable"],
+      "answer": "Read Committed"
+    },
+    {
+      "question": "Which algorithm is used in public key cryptography?",
+      "options": ["AES", "RSA", "SHA-256", "MD5"],
+      "answer": "RSA"
+    },
+    {
+      "question": "What is the space complexity of DFS on a graph?",
+      "options": ["O(V)", "O(E)", "O(V+E)", "O(1)"],
+      "answer": "O(V)"
+    },
+    {
+      "question": "In microservices, which pattern handles service failures gracefully?",
+      "options": ["Singleton", "Circuit Breaker", "Observer", "Factory"],
+      "answer": "Circuit Breaker"
+    },
+    {
+      "question": "Which type of testing checks integration of different modules?",
+      "options": ["Unit Testing", "System Testing", "Integration Testing", "Regression Testing"],
+      "answer": "Integration Testing"
+    },
+    {
+      "question": "What will this code return?\nPromise.resolve(1).then(x => x+1).then(x => { throw new Error('fail') }).catch(() => 3).then(x => x+1);",
+      "options": ["2", "3", "4", "Error"],
+      "answer": "4"
+    }
+   
+  ]
+}
